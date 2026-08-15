@@ -1,0 +1,115 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 50px 50px 0 50px;
+  background-color: wheat;
+}
+.main h1 {
+  font-size: 50px;
+}
+.logo{
+  background-color: darkblue;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  float: left;
+}
+#banner{
+  width: 700px;
+  height: 220px;
+  border: 10px solid sandybrown;
+  border-radius: 20px;
+  margin: 20px;
+  float: left;
+}
+#b-side{
+  background-color: chocolate;
+  width: 380px;
+  height: 180px;
+  border: 5px solid brown;
+  float: inline-end;
+  border-radius: 350px;
+  font-size: 22px;
+  text-align: center;
+  padding-top: 29px;
+}
+#second-header{
+  display: inline-block;
+  color: midnightblue;
+}
+.left-card{
+  float: right;
+}
+.tile-image{
+  width: 300px;
+  margin-right: 40px;
+  margin-left: 20px;
+  float: right;
+}
+.right-card{
+  margin-bottom: 170px;
+}
+
+footer {
+  color: midnightblue;
+  clear: both;
+  margin: 20px;
+}
+#f-logo{
+   background-color: darkblue;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: inline;
+}
+
+@media (max-width: 600px) {
+  body{
+    display: block;
+  }
+  .name{
+    font-size: 50px;
+    color: midnightblue;
+  }
+  .main h1{
+    font-size: 20px;
+  }
+  .logo{
+  background-color: darkblue;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  clear: both;
+  }
+  #banner{
+  width: 300px;
+  height: 220px;
+  border: 5px solid sandybrown;
+  border-radius: 20px;
+}
+#b-side{
+  background-color: chocolate;
+  width: 300px;
+  height: 180px;
+  border: 5px solid brown;
+  border-radius: 30px;
+  font-size: 20px;
+  text-align: center;
+  padding-top: 29px;
+}
+h2{
+  font-size: 15px;
+}
+p{
+  font-size: 11px;
+}
+.tile-image{
+  display: block;
+  width: 80px;
+}
+.left-card{
+  clear: both;
+}
+.right-card{
+  clear: both;
+}
+}
